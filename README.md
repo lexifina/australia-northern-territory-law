@@ -1,5 +1,7 @@
 # Northern Territory (Australia) law, change by change
 
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of Northern Territory, Australia, which global-law reads at `australia/northern-territory/acts/`.
+
 The Acts of the Northern Territory Legislative Assembly in force today, as a git repository: 382 Acts, each with every
 reprint NT Legislation keeps from the first one this record can read. Each amending Act is one commit per day it took
 effect, across all the Acts it changed that day, credited to that Act and dated that day, at noon in Darwin. The text
