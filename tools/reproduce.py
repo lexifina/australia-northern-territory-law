@@ -17,7 +17,7 @@ import source
 HERE = Path(__file__).resolve().parent
 SITE = 'https://legislation.nt.gov.au'
 TERMS = 'https://legislation.nt.gov.au/en/Footer/Terms-of-Use'
-MODEL = 'Claude Opus 5.5 (model id `claude-opus-5-5`)'
+MODEL = 'an AI model'
 
 
 def record_to(built: list[dict], today: str) -> str:
